@@ -1,0 +1,436 @@
+ @media screen and (min-width:450px) and (max-width: 768px) {
+    body{
+        font-size: 1rem;
+      font-family: 'Libre Franklin';
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      min-height: 100vh;
+      background:rgb(230,239,246);
+    }
+    .container{
+        width:400px;
+        margin: 6rem auto;
+
+    }
+   .sign, .benefits{
+        padding: 0.5rem 2rem;
+    }
+    .section1{
+        padding: 1rem 0 1rem 2rem;
+        background: #ffffff;
+    }
+    .section1-title{
+        color:rgb(52,161,157);
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+    .section1-subtitle{
+        color:rgb(194,219,68);
+        margin-top: 2rem;
+        font-weight: bold;
+        max-width: 25ch;
+        font-size: 1.1rem;
+        
+        line-height: 25px;
+    }
+    .section1-text{
+        line-height: 35px;
+        max-width: 30ch;
+        color:rgb(168, 172, 175);
+    }
+    .sign{
+        background: rgb(43,179,177);
+    }
+    .sign-title{
+        color:rgb(233,250,249);
+        max-width: 18ch;
+        font-size: 1.3rem; 
+        font-weight: bold;
+        
+      }
+   .money{
+    font-size: 2.3rem;
+        color:rgb(252,254,252);
+        font-weight: bold;
+        letter-spacing: 1px;
+   }
+   .per{
+    font-size: 1.2rem;
+    color:rgb(115,202,203);
+   min-width: 100px;
+   margin-left: 1rem;
+   }
+   .he{
+    width: 2.3rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    margin-top: 2rem;
+   }
+   .sign-text{
+    font-size: 1.2rem;
+    color:rgb(208, 234, 233);   
+   }
+   .button{
+    width: 100%;
+    height: 3.5rem;
+    margin: 3rem auto 1rem;
+    background:#bfdf32;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:rgb(245,252,220);
+    font-size: 1.1rem;
+   }
+   .benefits{
+    background: rgb(74,190,189);
+    padding-bottom: 2rem;
+   }
+ .marker{
+   list-style: none;
+   }
+   li{
+    margin-left: -2.5rem;
+    margin-bottom: 0.5rem;
+    color:rgb(168,228,230);
+   }
+   .benefits-title{
+   font-size: 1.3rem; 
+     color:rgb(233,250,249);
+      font-weight: bold;
+       
+   }
+}
+ @media screen and (min-width:350px) and (max-width:450px){
+    body{
+        font-size: 1rem;
+      font-family: 'Libre Franklin';
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      min-height: 100vh;
+      background:rgb(230,239,246);
+    }
+    .container{
+        width:320px;
+        margin: 6rem auto;
+
+    }
+   .sign, .benefits{
+        padding: 0.5rem 1.5rem;
+    }
+    .section1{
+        padding: 1rem 0 1rem 1.5rem;
+        background: #ffffff;
+    }
+    .section1-title{
+        color:rgb(52,161,157);
+        font-size: 1.3rem;
+        font-weight: bold;
+    }
+    .section1-subtitle{
+        color:rgb(194,219,68);
+        margin-top: 2rem;
+        font-weight: bold;
+        max-width: 25ch;
+        font-size: 1rem;
+        
+        line-height: 25px;
+    }
+    .section1-text{
+        line-height: 27px;
+        max-width: 30ch;
+        color:rgb(168, 172, 175);
+        font-size: 0.8rem;
+    }
+    .sign{
+        background: rgb(43,179,177);
+    }
+    .sign-title{
+        color:rgb(233,250,249);
+        max-width: 18ch;
+        font-size: 1.1rem; 
+        font-weight: bold;
+        
+      }
+   .money{
+    font-size: 2rem;
+        color:rgb(252,254,252);
+        font-weight: bold;
+        letter-spacing: 1px;
+   }
+   .per{
+    font-size: 1rem;
+    color:rgb(115,202,203);
+   min-width: 100px;
+   margin-left: 1rem;
+   }
+   .he{
+    width: 2rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    margin-top: 2rem;
+   }
+   .sign-text{
+    font-size: 1rem;
+    color:rgb(208, 234, 233);   
+   }
+   .button{
+    width: 100%;
+    height: 3rem;
+    margin: 3rem auto 1rem;
+    background:#bfdf32;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:rgb(245,252,220);
+    font-size: 1rem;
+   }
+   .benefits{
+    background: rgb(74,190,189);
+    padding-bottom: 2rem;
+   }
+ .marker{
+   list-style: none;
+   }
+   li{
+    margin-left: -2.5rem;
+    margin-bottom: 0.5rem;
+    color:rgb(168,228,230);
+   }
+   .benefits-title{
+   font-size: 1.1rem; 
+     color:rgb(233,250,249);
+      font-weight: bold;
+       
+   }
+}
+ @media screen and (max-width:350px){
+    body{
+        font-size: 1rem;
+      font-family: 'Libre Franklin';
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      min-height: 100vh;
+      background:rgb(230,239,246);
+    }
+    .container{
+        width:280px;
+        margin: 6rem auto;
+
+    }
+   .sign, .benefits{
+        padding: 0.5rem 1.2rem;
+    }
+    .section1{
+        padding: 1rem 0 1rem 1.2rem;
+        background: #ffffff;
+    }
+    .section1-title{
+        color:rgb(52,161,157);
+        font-size: 1.1rem;
+        font-weight: bold;
+    }
+    .section1-subtitle{
+        color:rgb(194,219,68);
+        margin-top: 2rem;
+        font-weight: bold;
+        max-width: 25ch;
+        font-size: 0.85rem;
+        
+        line-height: 25px;
+    }
+    .section1-text{
+        line-height: 27px;
+        max-width: 30ch;
+        color:rgb(168, 172, 175);
+        font-size: 0.7rem;
+    }
+    .sign{
+        background: rgb(43,179,177);
+    }
+    .sign-title{
+        color:rgb(233,250,249);
+        max-width: 18ch;
+        font-size: 1rem; 
+        font-weight: bold;
+        
+      }
+   .money{
+    font-size: 1.7rem;
+        color:rgb(252,254,252);
+        font-weight: bold;
+        letter-spacing: 1px;
+   }
+   .per{
+    font-size: 0.9rem;
+    color:rgb(115,202,203);
+   min-width: 100px;
+   margin-left: 1rem;
+   }
+   .he{
+    width: 1.7rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    margin-top: 2rem;
+   }
+   .sign-text{
+    font-size: 0.85rem;
+    color:rgb(208, 234, 233);   
+   }
+   .button{
+    width: 100%;
+    height: 2.5rem;
+    margin: 3rem auto 1rem;
+    background:#bfdf32;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:rgb(245,252,220);
+    font-size: 0.9rem;
+   }
+   .benefits{
+    background: rgb(74,190,189);
+    padding-bottom: 2rem;
+   }
+ .marker{
+   list-style: none;
+   }
+   li{
+    margin-left: -2.5rem;
+    margin-bottom: 0.5rem;
+    color:rgb(168,228,230);
+    font-size:0.9rem;
+   }
+   .benefits-title{
+   font-size: 1rem; 
+     color:rgb(233,250,249);
+      font-weight: bold;
+       
+   }
+}
+     @media screen and (min-width:769px){
+         body{
+        font-size: 1rem;
+      font-family: 'Libre Franklin';
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      min-height: 100vh;
+      background:rgb(230,239,246);
+    }
+    .container{
+       width: 600px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-rows: 200px 1fr;
+
+    }
+    .section2{
+      display: grid;
+        grid-template-columns: 1fr 1fr;  
+    }
+   .sign, .benefits{
+        padding: 0.5rem 2rem;
+    }
+    .section1{
+        padding: 1rem 0 1rem 2rem;
+        background: #ffffff;
+    }
+    .section1-title{
+        color:rgb(52,161,157);
+        font-size: 1.3rem;
+        font-weight: bold;
+    }
+    .section1-subtitle{
+        color:rgb(194,219,68);
+        margin-top: 2rem;
+        font-weight: bold;
+         
+        font-size: 1rem;
+        
+        
+    }
+    .section1-text{
+        max-width: 50ch;
+        line-height: 20px;
+        color:rgb(168, 172, 175);
+        font-size: 0.8rem;
+    }
+    .sign{
+        background: rgb(43,179,177);
+    }
+    .sign-title{
+        color:rgb(233,250,249);
+        max-width: 18ch;
+        font-size: 1.1rem; 
+        font-weight: bold;
+        
+      }
+   .money{
+    font-size: 1.9rem;
+        color:rgb(252,254,252);
+        font-weight: bold;
+        letter-spacing: 1px;
+   }
+   .per{
+    font-size: 1rem;
+    color:rgb(115,202,203);
+   min-width: 100px;
+   margin-left: 1rem;
+   }
+   .he{
+    width: 1.9rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    margin-top: 1.5rem;
+   }
+   .sign-text{
+    font-size: 0.9rem;
+    color:rgb(208, 234, 233);   
+   }
+   .button{
+    width: 90%;
+    height: 2.5rem;
+    margin: 2rem 0rem ;
+    background:#bfdf32;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:rgb(245,252,220);
+    font-size: 0.9rem;
+   }
+   .benefits{
+    background: rgb(74,190,189);
+    padding-bottom: 2rem;
+   }
+ .marker{
+   list-style: none;
+   }
+   li{
+    margin-left: -2.5rem;
+    margin-bottom: 0.3rem;
+    color:rgb(168,228,230);
+    font-size: 0.85rem;
+   }
+   .benefits-title{
+   font-size: 1.1rem; 
+     color:rgb(233,250,249);
+      font-weight: bold;
+       
+   }
+     }
+    
